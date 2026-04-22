@@ -1,0 +1,16 @@
+/home/belkan/Proyectos/PruebaTecnica/Sonda/back/application/bin/Debug/net8.0/application.deps.json
+/home/belkan/Proyectos/PruebaTecnica/Sonda/back/application/bin/Debug/net8.0/application.dll
+/home/belkan/Proyectos/PruebaTecnica/Sonda/back/application/bin/Debug/net8.0/application.pdb
+/home/belkan/Proyectos/PruebaTecnica/Sonda/back/application/bin/Debug/net8.0/domain.dll
+/home/belkan/Proyectos/PruebaTecnica/Sonda/back/application/bin/Debug/net8.0/domain.pdb
+/home/belkan/Proyectos/PruebaTecnica/Sonda/back/application/obj/Debug/net8.0/application.csproj.AssemblyReference.cache
+/home/belkan/Proyectos/PruebaTecnica/Sonda/back/application/obj/Debug/net8.0/application.GeneratedMSBuildEditorConfig.editorconfig
+/home/belkan/Proyectos/PruebaTecnica/Sonda/back/application/obj/Debug/net8.0/application.AssemblyInfoInputs.cache
+/home/belkan/Proyectos/PruebaTecnica/Sonda/back/application/obj/Debug/net8.0/application.AssemblyInfo.cs
+/home/belkan/Proyectos/PruebaTecnica/Sonda/back/application/obj/Debug/net8.0/application.csproj.CoreCompileInputs.cache
+/home/belkan/Proyectos/PruebaTecnica/Sonda/back/application/obj/Debug/net8.0/applicat.45FA8C82.Up2Date
+/home/belkan/Proyectos/PruebaTecnica/Sonda/back/application/obj/Debug/net8.0/application.dll
+/home/belkan/Proyectos/PruebaTecnica/Sonda/back/application/obj/Debug/net8.0/refint/application.dll
+/home/belkan/Proyectos/PruebaTecnica/Sonda/back/application/obj/Debug/net8.0/application.pdb
+/home/belkan/Proyectos/PruebaTecnica/Sonda/back/application/obj/Debug/net8.0/ref/application.dll
+/home/belkan/Proyectos/PruebaTecnica/Sonda/back/application/obj/Debug/net8.0/application.sourcelink.json
